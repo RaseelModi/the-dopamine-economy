@@ -1,4 +1,3 @@
-# the-dopamine-factory
 # the-dopamine-economy
 
 **How To Use**
